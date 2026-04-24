@@ -23,7 +23,7 @@ Análisis y corrección de permisos aplicando principio de privilegio mínimo
 
 ### 📊 Análisis de Logs en Linux  
 Uso de grep para detectar errores y analizar actividad en archivos de logs  
-
+[Ver proyecto](https://github.com/santyrovito2006-sketch/linux-log-analysis)
 ---
 
 ## 🚀 Objetivo  
