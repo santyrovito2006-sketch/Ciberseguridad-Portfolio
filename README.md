@@ -27,7 +27,7 @@ Uso de comandos como grep para detectar errores y analizar actividad en archivos
 [Ver proyecto](https://github.com/santyrovito2006-sketch/linux-log-analysis)
 ---
 
-🛡️ SQL Security Analysis  
+### 🛡️ SQL Security Analysis  
 
 Análisis de intentos de inicio de sesión y empleados utilizando filtros avanzados en SQL (WHERE, AND, OR, NOT, LIKE).  
 
