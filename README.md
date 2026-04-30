@@ -11,7 +11,8 @@ Soy estudiante de programación enfocado en ciberseguridad. Actualmente estoy ap
 - Linux  
 - Bash  
 - Redes (TCP/IP, DNS, HTTP)  
-- Análisis de logs  
+- Análisis de logs
+- SQL (filtrado de datos, consultas, análisis) 
 - Git & GitHub  
 
 ---
@@ -22,9 +23,15 @@ Soy estudiante de programación enfocado en ciberseguridad. Actualmente estoy ap
 Análisis y corrección de permisos aplicando principio de privilegio mínimo  
 
 ### 📊 Análisis de Logs en Linux  
-Uso de grep para detectar errores y analizar actividad en archivos de logs  
+Uso de comandos como grep para detectar errores y analizar actividad en archivos de logs. 
 [Ver proyecto](https://github.com/santyrovito2006-sketch/linux-log-analysis)
 ---
+
+🛡️ SQL Security Analysis  
+
+Análisis de intentos de inicio de sesión y empleados utilizando filtros avanzados en SQL (WHERE, AND, OR, NOT, LIKE).  
+
+[Ver proyecto](https://github.com/santyrovito2006-sketch/sql-security-analysis)
 
 ## 🚀 Objetivo  
 
